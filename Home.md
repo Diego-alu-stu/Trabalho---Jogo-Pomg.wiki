@@ -1,6 +1,7 @@
-Seja Bem vindo ao Trabalho---Jogo-Pomg wiki!
+# Seja Bem vindo ao Trabalho---Jogo-Pomg wiki!
 Este é um trablaho que visa criar um Jogo Pomg apartir da Linguagem C, feito por 2 estudantes do 2º Semestre em Ciências da Computação. As insatruções estão aí abaixo:
-#Especificação da Tarefa#
+
+## Especificação da Tarefa
 
 1. Forme uma equipe de no máximo 3 integrantes;
 
@@ -15,7 +16,7 @@ Este é um trablaho que visa criar um Jogo Pomg apartir da Linguagem C, feito po
 6. Suba na tarefa o arquivo zip com código do projeto. Se houver, suba também o diário de registro de uso de IA e o roteiro de configuração do ambiente de desenvolvimento utilizado pela equipe.
 
 
-#Observações#
+### Observações
 
 O programa deve exibir o placar no topo da matriz, tratar colisões da bola com bordas e raquetes, movimentar ambas as raquetes e deve permitir uma nova partida.
 
